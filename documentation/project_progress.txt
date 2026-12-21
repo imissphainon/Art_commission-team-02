@@ -1,0 +1,39 @@
+1. Project Overview
+
+This project focuses on creating a digital art commission based on a client's request and references. The goal is to produce artwork that meets the client's preferences through communication and feedback.
+
+2. Client Requirements
+
+The client requested a digital illustration and provided reference images to show what they wanted.
+
+3. Development Process
+
+Step 1: Initial Sketch
+
+we created an initial sketch based on the client's references and presented it to them for feedback.
+
+Step 2: Base Coloring
+
+After discussing the sketch with the client, we applied the initial base colors and showed the progress to the client.
+
+Step 3: Color Revision
+
+The client requested to see an alternative color combination. we created another version to compare with the original.
+
+After reviewing both versions, the client decided that they preferred the original colors.
+
+Step 4: Final Artwork
+
+we continued working on the illustration using the client's preferred colors and completed the final artwork.
+
+4. Client Feedback
+
+Throughout the project, the client participated by reviewing the sketch, giving feedback on the colors, and choosing their preferred version.
+
+5. Final Outcome
+
+The final illustration was completed based on the client's references and preferences.
+
+6. Improvements After Midterm
+
+After the midterm submission, we continued developing the artwork by testing alternative colors based on client feedback. After the client selected the original color combination, we completed the final illustration.
